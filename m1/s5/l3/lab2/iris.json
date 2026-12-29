@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "label": "setosa",
+    "length": 5.1
+  },
+  {
+    "id": 2,
+    "label": "versicolor",
+    "length": 6.4
+  },
+  {
+    "id": 3,
+    "label": "virginica",
+    "length": 5.9
+  }
+]

@@ -1,0 +1,1883 @@
+[
+  {
+    "price": 437000,
+    "area_sqm": 131.8,
+    "rooms": 2,
+    "year_built": 1978,
+    "neighborhood": "Lakeview",
+    "condition": "fair",
+    "listing_date": "2023-04-15"
+  },
+  {
+    "price": 268000,
+    "area_sqm": 112.1,
+    "rooms": 5,
+    "year_built": 1953,
+    "neighborhood": "Downtown",
+    "condition": "good",
+    "listing_date": "2024-10-27"
+  },
+  {
+    "price": 268000,
+    "area_sqm": 102.2,
+    "rooms": 6,
+    "year_built": 2004,
+    "neighborhood": "Southgate",
+    "condition": "fair",
+    "listing_date": "2023-06-09"
+  },
+  {
+    "price": null,
+    "area_sqm": 66.6,
+    "rooms": 1,
+    "year_built": 2008,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2024-01-23"
+  },
+  {
+    "price": 150000,
+    "area_sqm": 78.1,
+    "rooms": 1,
+    "year_built": 1979,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2023-03-23"
+  },
+  {
+    "price": 203000,
+    "area_sqm": 121.7,
+    "rooms": 2,
+    "year_built": 1984,
+    "neighborhood": "Southgate",
+    "condition": "good",
+    "listing_date": "2024-11-30"
+  },
+  {
+    "price": 281000,
+    "area_sqm": 105.6,
+    "rooms": 6,
+    "year_built": 2021,
+    "neighborhood": "Riverside",
+    "condition": "fair",
+    "listing_date": null
+  },
+  {
+    "price": 173000,
+    "area_sqm": 106.5,
+    "rooms": 5,
+    "year_built": 1990,
+    "neighborhood": "Hillcrest",
+    "condition": "fair",
+    "listing_date": "2024-05-26"
+  },
+  {
+    "price": 309000,
+    "area_sqm": 62.7,
+    "rooms": 6,
+    "year_built": 2004,
+    "neighborhood": "Riverside",
+    "condition": "excellent",
+    "listing_date": "2024-02-13"
+  },
+  {
+    "price": 232000,
+    "area_sqm": 104.2,
+    "rooms": 6,
+    "year_built": 1970,
+    "neighborhood": "Southgate",
+    "condition": "good",
+    "listing_date": "2024-03-08"
+  },
+  {
+    "price": 222000,
+    "area_sqm": 89.2,
+    "rooms": 1,
+    "year_built": 1964,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2024-07-03"
+  },
+  {
+    "price": 222000,
+    "area_sqm": 121.3,
+    "rooms": 6,
+    "year_built": 1983,
+    "neighborhood": "Riverside",
+    "condition": "excellent",
+    "listing_date": "2023-07-02"
+  },
+  {
+    "price": 189000,
+    "area_sqm": 89.1,
+    "rooms": 2,
+    "year_built": 2019,
+    "neighborhood": "Northend",
+    "condition": "excellent",
+    "listing_date": "2024-06-27"
+  },
+  {
+    "price": 209000,
+    "area_sqm": 60.9,
+    "rooms": 3,
+    "year_built": 1980,
+    "neighborhood": "Hillcrest",
+    "condition": "poor",
+    "listing_date": "2024-08-03"
+  },
+  {
+    "price": 207000,
+    "area_sqm": 96.8,
+    "rooms": 6,
+    "year_built": 2010,
+    "neighborhood": "Southgate",
+    "condition": "excellent",
+    "listing_date": "2023-06-19"
+  },
+  {
+    "price": 201000,
+    "area_sqm": 54.1,
+    "rooms": 6,
+    "year_built": 1989,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2024-11-18"
+  },
+  {
+    "price": null,
+    "area_sqm": 102.4,
+    "rooms": 5,
+    "year_built": 1979,
+    "neighborhood": "Riverside",
+    "condition": "good",
+    "listing_date": "2023-01-08"
+  },
+  {
+    "price": 205000,
+    "area_sqm": 131.5,
+    "rooms": 3,
+    "year_built": 2012,
+    "neighborhood": "Southgate",
+    "condition": "fair",
+    "listing_date": "2023-05-16"
+  },
+  {
+    "price": 437000,
+    "area_sqm": 81.8,
+    "rooms": 1,
+    "year_built": 2005,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2024-02-25"
+  },
+  {
+    "price": 295000,
+    "area_sqm": 118.0,
+    "rooms": 1,
+    "year_built": 1981,
+    "neighborhood": "Downtown",
+    "condition": "fair",
+    "listing_date": "2024-07-03"
+  },
+  {
+    "price": 194000,
+    "area_sqm": 120.9,
+    "rooms": 5,
+    "year_built": 1962,
+    "neighborhood": "Downtown",
+    "condition": "poor",
+    "listing_date": "2024-07-07"
+  },
+  {
+    "price": 275000,
+    "area_sqm": 119.1,
+    "rooms": 4,
+    "year_built": 1957,
+    "neighborhood": "Riverside",
+    "condition": "fair",
+    "listing_date": "2023-01-03"
+  },
+  {
+    "price": 398000,
+    "area_sqm": null,
+    "rooms": 5,
+    "year_built": 2012,
+    "neighborhood": "Eastgate",
+    "condition": "fair",
+    "listing_date": "2023-10-31"
+  },
+  {
+    "price": 207000,
+    "area_sqm": 114.0,
+    "rooms": 5,
+    "year_built": 2017,
+    "neighborhood": "Hillcrest",
+    "condition": "fair",
+    "listing_date": "2024-06-04"
+  },
+  {
+    "price": 237000,
+    "area_sqm": 140.6,
+    "rooms": 5,
+    "year_built": 1981,
+    "neighborhood": "Riverside",
+    "condition": "good",
+    "listing_date": "2023-02-10"
+  },
+  {
+    "price": 190000,
+    "area_sqm": 145.7,
+    "rooms": 2,
+    "year_built": 1983,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2024-11-18"
+  },
+  {
+    "price": 146000,
+    "area_sqm": 128.0,
+    "rooms": 1,
+    "year_built": 1959,
+    "neighborhood": "Downtown",
+    "condition": "good",
+    "listing_date": "2024-06-02"
+  },
+  {
+    "price": 175000,
+    "area_sqm": 131.4,
+    "rooms": 5,
+    "year_built": 1988,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2024-10-31"
+  },
+  {
+    "price": 265000,
+    "area_sqm": 94.0,
+    "rooms": 1,
+    "year_built": 1963,
+    "neighborhood": "Downtown",
+    "condition": "good",
+    "listing_date": "2023-06-09"
+  },
+  {
+    "price": 413000,
+    "area_sqm": null,
+    "rooms": 3,
+    "year_built": 1956,
+    "neighborhood": "Lakeview",
+    "condition": "poor",
+    "listing_date": "2024-03-09"
+  },
+  {
+    "price": null,
+    "area_sqm": 127.5,
+    "rooms": 6,
+    "year_built": 2004,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2023-04-25"
+  },
+  {
+    "price": 197000,
+    "area_sqm": 127.9,
+    "rooms": 4,
+    "year_built": 1966,
+    "neighborhood": "Southgate",
+    "condition": "poor",
+    "listing_date": "2024-01-09"
+  },
+  {
+    "price": 287000,
+    "area_sqm": 59.5,
+    "rooms": 3,
+    "year_built": 2021,
+    "neighborhood": "Riverside",
+    "condition": "excellent",
+    "listing_date": "2024-02-21"
+  },
+  {
+    "price": 377000,
+    "area_sqm": 91.8,
+    "rooms": 4,
+    "year_built": 1953,
+    "neighborhood": "Riverside",
+    "condition": "fair",
+    "listing_date": "2023-12-07"
+  },
+  {
+    "price": 303000,
+    "area_sqm": 152.5,
+    "rooms": 1,
+    "year_built": 1998,
+    "neighborhood": "Riverside",
+    "condition": "excellent",
+    "listing_date": "2024-04-26"
+  },
+  {
+    "price": 233000,
+    "area_sqm": 84.6,
+    "rooms": 6,
+    "year_built": 1974,
+    "neighborhood": "Southgate",
+    "condition": "good",
+    "listing_date": "2023-10-13"
+  },
+  {
+    "price": 383000,
+    "area_sqm": 47.8,
+    "rooms": 3,
+    "year_built": 1953,
+    "neighborhood": "Eastgate",
+    "condition": "fair",
+    "listing_date": "2023-09-25"
+  },
+  {
+    "price": 374000,
+    "area_sqm": null,
+    "rooms": 4,
+    "year_built": 2015,
+    "neighborhood": "Eastgate",
+    "condition": "fair",
+    "listing_date": "2024-08-13"
+  },
+  {
+    "price": 179000,
+    "area_sqm": 88.6,
+    "rooms": 6,
+    "year_built": 1975,
+    "neighborhood": "Southgate",
+    "condition": "good",
+    "listing_date": "2023-03-13"
+  },
+  {
+    "price": 245000,
+    "area_sqm": 75.1,
+    "rooms": 3,
+    "year_built": 2002,
+    "neighborhood": "Downtown",
+    "condition": "fair",
+    "listing_date": "2024-12-14"
+  },
+  {
+    "price": 380000,
+    "area_sqm": 81.5,
+    "rooms": 5,
+    "year_built": 1988,
+    "neighborhood": "Lakeview",
+    "condition": "good",
+    "listing_date": "2023-01-01"
+  },
+  {
+    "price": 157000,
+    "area_sqm": 107.1,
+    "rooms": 2,
+    "year_built": 2015,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2023-06-23"
+  },
+  {
+    "price": 271000,
+    "area_sqm": null,
+    "rooms": 6,
+    "year_built": 1989,
+    "neighborhood": "Downtown",
+    "condition": "fair",
+    "listing_date": "2023-07-23"
+  },
+  {
+    "price": 245000,
+    "area_sqm": 113.7,
+    "rooms": 6,
+    "year_built": 2023,
+    "neighborhood": "Southgate",
+    "condition": "fair",
+    "listing_date": "2024-12-14"
+  },
+  {
+    "price": 255000,
+    "area_sqm": null,
+    "rooms": 4,
+    "year_built": 1978,
+    "neighborhood": "Southgate",
+    "condition": "fair",
+    "listing_date": "2024-12-13"
+  },
+  {
+    "price": 463000,
+    "area_sqm": 124.9,
+    "rooms": 5,
+    "year_built": 2021,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2024-03-29"
+  },
+  {
+    "price": 187000,
+    "area_sqm": 105.9,
+    "rooms": 4,
+    "year_built": 2007,
+    "neighborhood": "Northend",
+    "condition": "fair",
+    "listing_date": "2023-09-11"
+  },
+  {
+    "price": 308000,
+    "area_sqm": 111.9,
+    "rooms": 3,
+    "year_built": 1980,
+    "neighborhood": "Riverside",
+    "condition": "fair",
+    "listing_date": "2023-11-24"
+  },
+  {
+    "price": null,
+    "area_sqm": 89.5,
+    "rooms": 4,
+    "year_built": 1992,
+    "neighborhood": "Riverside",
+    "condition": "good",
+    "listing_date": "2024-03-01"
+  },
+  {
+    "price": 473000,
+    "area_sqm": 107.6,
+    "rooms": 5,
+    "year_built": 1998,
+    "neighborhood": "Lakeview",
+    "condition": "good",
+    "listing_date": "2023-12-27"
+  },
+  {
+    "price": 200000,
+    "area_sqm": null,
+    "rooms": 5,
+    "year_built": 1978,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2023-10-07"
+  },
+  {
+    "price": 409000,
+    "area_sqm": 43.3,
+    "rooms": 2,
+    "year_built": 2018,
+    "neighborhood": "Eastgate",
+    "condition": "poor",
+    "listing_date": "2024-02-08"
+  },
+  {
+    "price": 212000,
+    "area_sqm": 102.3,
+    "rooms": 4,
+    "year_built": 1991,
+    "neighborhood": "Southgate",
+    "condition": "fair",
+    "listing_date": "2023-12-01"
+  },
+  {
+    "price": 425000,
+    "area_sqm": 112.4,
+    "rooms": 1,
+    "year_built": 2019,
+    "neighborhood": "Eastgate",
+    "condition": "poor",
+    "listing_date": "2023-12-25"
+  },
+  {
+    "price": 269000,
+    "area_sqm": 93.8,
+    "rooms": 1,
+    "year_built": 1969,
+    "neighborhood": "Downtown",
+    "condition": "fair",
+    "listing_date": "2024-04-29"
+  },
+  {
+    "price": 196000,
+    "area_sqm": 130.0,
+    "rooms": 6,
+    "year_built": 1964,
+    "neighborhood": "Southgate",
+    "condition": null,
+    "listing_date": "2023-06-17"
+  },
+  {
+    "price": 417000,
+    "area_sqm": 84.1,
+    "rooms": 6,
+    "year_built": 1975,
+    "neighborhood": "Lakeview",
+    "condition": "poor",
+    "listing_date": "2024-12-08"
+  },
+  {
+    "price": 361000,
+    "area_sqm": 91.0,
+    "rooms": 5,
+    "year_built": 1955,
+    "neighborhood": "Lakeview",
+    "condition": "fair",
+    "listing_date": null
+  },
+  {
+    "price": 436000,
+    "area_sqm": 87.3,
+    "rooms": 3,
+    "year_built": 2008,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2024-03-21"
+  },
+  {
+    "price": 204000,
+    "area_sqm": 66.9,
+    "rooms": 6,
+    "year_built": 1984,
+    "neighborhood": "Northend",
+    "condition": "fair",
+    "listing_date": "2023-09-09"
+  },
+  {
+    "price": 356000,
+    "area_sqm": 81.1,
+    "rooms": 3,
+    "year_built": 1953,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2023-11-29"
+  },
+  {
+    "price": 194000,
+    "area_sqm": 77.0,
+    "rooms": 1,
+    "year_built": 2016,
+    "neighborhood": "Northend",
+    "condition": "excellent",
+    "listing_date": "2023-03-29"
+  },
+  {
+    "price": 389000,
+    "area_sqm": 72.3,
+    "rooms": 1,
+    "year_built": 1961,
+    "neighborhood": "Eastgate",
+    "condition": "fair",
+    "listing_date": "2024-02-19"
+  },
+  {
+    "price": 155000,
+    "area_sqm": 184.2,
+    "rooms": 5,
+    "year_built": 1992,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2024-04-09"
+  },
+  {
+    "price": 247000,
+    "area_sqm": 26.4,
+    "rooms": 6,
+    "year_built": 1973,
+    "neighborhood": "Downtown",
+    "condition": "fair",
+    "listing_date": "2024-05-10"
+  },
+  {
+    "price": 262000,
+    "area_sqm": 78.2,
+    "rooms": 3,
+    "year_built": 1972,
+    "neighborhood": "Downtown",
+    "condition": "fair",
+    "listing_date": "2024-12-26"
+  },
+  {
+    "price": 441000,
+    "area_sqm": 85.3,
+    "rooms": 4,
+    "year_built": 1963,
+    "neighborhood": "Lakeview",
+    "condition": "excellent",
+    "listing_date": "2024-08-10"
+  },
+  {
+    "price": 203000,
+    "area_sqm": null,
+    "rooms": 1,
+    "year_built": 2001,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2024-08-13"
+  },
+  {
+    "price": 194000,
+    "area_sqm": 111.6,
+    "rooms": 5,
+    "year_built": 2003,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2024-09-25"
+  },
+  {
+    "price": 196000,
+    "area_sqm": 83.2,
+    "rooms": 5,
+    "year_built": 1957,
+    "neighborhood": "Southgate",
+    "condition": "good",
+    "listing_date": "2023-04-12"
+  },
+  {
+    "price": 313000,
+    "area_sqm": 137.9,
+    "rooms": 2,
+    "year_built": 1950,
+    "neighborhood": "Riverside",
+    "condition": "good",
+    "listing_date": "2024-12-06"
+  },
+  {
+    "price": 391000,
+    "area_sqm": 91.1,
+    "rooms": 2,
+    "year_built": 1983,
+    "neighborhood": "Lakeview",
+    "condition": "good",
+    "listing_date": "2024-10-02"
+  },
+  {
+    "price": 261000,
+    "area_sqm": 47.5,
+    "rooms": 2,
+    "year_built": 1959,
+    "neighborhood": "Riverside",
+    "condition": "poor",
+    "listing_date": "2023-11-11"
+  },
+  {
+    "price": 395000,
+    "area_sqm": null,
+    "rooms": 3,
+    "year_built": 2014,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2024-03-24"
+  },
+  {
+    "price": 195000,
+    "area_sqm": 103.5,
+    "rooms": 6,
+    "year_built": 2023,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2023-01-22"
+  },
+  {
+    "price": 234000,
+    "area_sqm": 132.4,
+    "rooms": 4,
+    "year_built": 1985,
+    "neighborhood": "Southgate",
+    "condition": "fair",
+    "listing_date": "2024-08-22"
+  },
+  {
+    "price": 387000,
+    "area_sqm": 138.7,
+    "rooms": 2,
+    "year_built": 1992,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2024-05-22"
+  },
+  {
+    "price": 458000,
+    "area_sqm": 112.0,
+    "rooms": 1,
+    "year_built": 2001,
+    "neighborhood": "Eastgate",
+    "condition": "excellent",
+    "listing_date": "2023-01-02"
+  },
+  {
+    "price": 162000,
+    "area_sqm": 75.5,
+    "rooms": 4,
+    "year_built": 1956,
+    "neighborhood": "Hillcrest",
+    "condition": "fair",
+    "listing_date": "2024-07-16"
+  },
+  {
+    "price": 291000,
+    "area_sqm": 93.1,
+    "rooms": 2,
+    "year_built": 1970,
+    "neighborhood": "Downtown",
+    "condition": "fair",
+    "listing_date": "2023-01-15"
+  },
+  {
+    "price": 495000,
+    "area_sqm": 85.8,
+    "rooms": 2,
+    "year_built": 2013,
+    "neighborhood": "Eastgate",
+    "condition": "excellent",
+    "listing_date": "2023-10-26"
+  },
+  {
+    "price": 290000,
+    "area_sqm": 104.5,
+    "rooms": 2,
+    "year_built": 2015,
+    "neighborhood": "Riverside",
+    "condition": "good",
+    "listing_date": "2023-05-20"
+  },
+  {
+    "price": 171000,
+    "area_sqm": 97.3,
+    "rooms": 3,
+    "year_built": 1988,
+    "neighborhood": "Southgate",
+    "condition": "excellent",
+    "listing_date": "2024-08-16"
+  },
+  {
+    "price": 162000,
+    "area_sqm": 144.2,
+    "rooms": 4,
+    "year_built": 2008,
+    "neighborhood": "Hillcrest",
+    "condition": "excellent",
+    "listing_date": "2023-07-13"
+  },
+  {
+    "price": 506000,
+    "area_sqm": 113.4,
+    "rooms": 6,
+    "year_built": 1998,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2024-11-10"
+  },
+  {
+    "price": null,
+    "area_sqm": 99.4,
+    "rooms": 1,
+    "year_built": 2006,
+    "neighborhood": "Riverside",
+    "condition": "poor",
+    "listing_date": "2024-04-12"
+  },
+  {
+    "price": 172000,
+    "area_sqm": 115.1,
+    "rooms": 3,
+    "year_built": 2000,
+    "neighborhood": "Downtown",
+    "condition": "good",
+    "listing_date": "2023-12-03"
+  },
+  {
+    "price": 420000,
+    "area_sqm": 77.4,
+    "rooms": 5,
+    "year_built": 1954,
+    "neighborhood": "Lakeview",
+    "condition": "good",
+    "listing_date": "2023-08-29"
+  },
+  {
+    "price": 510000,
+    "area_sqm": null,
+    "rooms": 6,
+    "year_built": 1962,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2024-12-11"
+  },
+  {
+    "price": 171000,
+    "area_sqm": 111.9,
+    "rooms": 5,
+    "year_built": 2002,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2023-07-04"
+  },
+  {
+    "price": 261000,
+    "area_sqm": null,
+    "rooms": 2,
+    "year_built": 2009,
+    "neighborhood": "Riverside",
+    "condition": "good",
+    "listing_date": "2024-04-15"
+  },
+  {
+    "price": 363000,
+    "area_sqm": 96.6,
+    "rooms": 3,
+    "year_built": 1988,
+    "neighborhood": "Lakeview",
+    "condition": "good",
+    "listing_date": "2024-03-10"
+  },
+  {
+    "price": 201000,
+    "area_sqm": 102.3,
+    "rooms": 5,
+    "year_built": 1995,
+    "neighborhood": "Southgate",
+    "condition": "good",
+    "listing_date": "2024-12-17"
+  },
+  {
+    "price": 228000,
+    "area_sqm": 61.0,
+    "rooms": 1,
+    "year_built": 2013,
+    "neighborhood": "Northend",
+    "condition": "excellent",
+    "listing_date": "2023-10-21"
+  },
+  {
+    "price": 269000,
+    "area_sqm": 68.9,
+    "rooms": 6,
+    "year_built": 1967,
+    "neighborhood": "Riverside",
+    "condition": "good",
+    "listing_date": "2024-10-04"
+  },
+  {
+    "price": 448000,
+    "area_sqm": 148.3,
+    "rooms": 3,
+    "year_built": 2003,
+    "neighborhood": "Lakeview",
+    "condition": "fair",
+    "listing_date": "2023-05-16"
+  },
+  {
+    "price": 188000,
+    "area_sqm": 79.8,
+    "rooms": 4,
+    "year_built": 1987,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2023-12-13"
+  },
+  {
+    "price": null,
+    "area_sqm": 62.9,
+    "rooms": 4,
+    "year_built": 2021,
+    "neighborhood": "Riverside",
+    "condition": "good",
+    "listing_date": "2024-02-09"
+  },
+  {
+    "price": 377000,
+    "area_sqm": 129.3,
+    "rooms": 6,
+    "year_built": 1997,
+    "neighborhood": "Lakeview",
+    "condition": "fair",
+    "listing_date": "2023-08-28"
+  },
+  {
+    "price": 202000,
+    "area_sqm": 110.7,
+    "rooms": 4,
+    "year_built": 1988,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2023-04-30"
+  },
+  {
+    "price": 254000,
+    "area_sqm": 137.1,
+    "rooms": 4,
+    "year_built": 2008,
+    "neighborhood": "Downtown",
+    "condition": "good",
+    "listing_date": "2024-12-14"
+  },
+  {
+    "price": null,
+    "area_sqm": 53.0,
+    "rooms": 5,
+    "year_built": 2002,
+    "neighborhood": "Eastgate",
+    "condition": "excellent",
+    "listing_date": "2023-10-14"
+  },
+  {
+    "price": 172000,
+    "area_sqm": 164.1,
+    "rooms": 3,
+    "year_built": 2019,
+    "neighborhood": "Southgate",
+    "condition": "excellent",
+    "listing_date": "2024-10-22"
+  },
+  {
+    "price": 225000,
+    "area_sqm": 88.2,
+    "rooms": 2,
+    "year_built": 1952,
+    "neighborhood": "Southgate",
+    "condition": "poor",
+    "listing_date": "2023-12-08"
+  },
+  {
+    "price": null,
+    "area_sqm": 86.7,
+    "rooms": 2,
+    "year_built": 1992,
+    "neighborhood": "Southgate",
+    "condition": "good",
+    "listing_date": "2024-09-02"
+  },
+  {
+    "price": 183000,
+    "area_sqm": null,
+    "rooms": 1,
+    "year_built": 1966,
+    "neighborhood": "Hillcrest",
+    "condition": "poor",
+    "listing_date": "2023-09-01"
+  },
+  {
+    "price": 342000,
+    "area_sqm": 91.9,
+    "rooms": 4,
+    "year_built": 2007,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2024-06-09"
+  },
+  {
+    "price": null,
+    "area_sqm": 41.1,
+    "rooms": 5,
+    "year_built": 1988,
+    "neighborhood": "Lakeview",
+    "condition": "good",
+    "listing_date": "2023-02-01"
+  },
+  {
+    "price": 412000,
+    "area_sqm": 68.4,
+    "rooms": 1,
+    "year_built": 1991,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2023-03-09"
+  },
+  {
+    "price": 488000,
+    "area_sqm": 98.8,
+    "rooms": 4,
+    "year_built": 2014,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2023-04-12"
+  },
+  {
+    "price": 197000,
+    "area_sqm": 79.5,
+    "rooms": 4,
+    "year_built": 1979,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2024-04-09"
+  },
+  {
+    "price": 171000,
+    "area_sqm": 112.3,
+    "rooms": 4,
+    "year_built": 1958,
+    "neighborhood": "Hillcrest",
+    "condition": "poor",
+    "listing_date": "2023-03-29"
+  },
+  {
+    "price": 256000,
+    "area_sqm": 127.7,
+    "rooms": 5,
+    "year_built": 1992,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2024-02-25"
+  },
+  {
+    "price": 416000,
+    "area_sqm": 107.8,
+    "rooms": 3,
+    "year_built": 1995,
+    "neighborhood": "Lakeview",
+    "condition": "fair",
+    "listing_date": "2024-06-03"
+  },
+  {
+    "price": 208000,
+    "area_sqm": 94.9,
+    "rooms": 3,
+    "year_built": 2023,
+    "neighborhood": "Southgate",
+    "condition": "fair",
+    "listing_date": "2024-03-15"
+  },
+  {
+    "price": 321000,
+    "area_sqm": 85.7,
+    "rooms": 6,
+    "year_built": 1984,
+    "neighborhood": "Lakeview",
+    "condition": "poor",
+    "listing_date": null
+  },
+  {
+    "price": 244000,
+    "area_sqm": 134.4,
+    "rooms": 1,
+    "year_built": 1968,
+    "neighborhood": "Southgate",
+    "condition": "good",
+    "listing_date": "2023-02-01"
+  },
+  {
+    "price": 269000,
+    "area_sqm": 135.0,
+    "rooms": 5,
+    "year_built": 1960,
+    "neighborhood": "Riverside",
+    "condition": "excellent",
+    "listing_date": "2023-06-09"
+  },
+  {
+    "price": 325000,
+    "area_sqm": 118.8,
+    "rooms": 4,
+    "year_built": 1984,
+    "neighborhood": "Lakeview",
+    "condition": "fair",
+    "listing_date": "2024-06-08"
+  },
+  {
+    "price": null,
+    "area_sqm": 95.7,
+    "rooms": 2,
+    "year_built": 2000,
+    "neighborhood": "Eastgate",
+    "condition": "excellent",
+    "listing_date": "2023-02-26"
+  },
+  {
+    "price": 177000,
+    "area_sqm": 114.7,
+    "rooms": 4,
+    "year_built": 2005,
+    "neighborhood": "Hillcrest",
+    "condition": "fair",
+    "listing_date": "2024-01-25"
+  },
+  {
+    "price": 219000,
+    "area_sqm": 126.1,
+    "rooms": 1,
+    "year_built": 2005,
+    "neighborhood": "Hillcrest",
+    "condition": "poor",
+    "listing_date": "2023-03-21"
+  },
+  {
+    "price": 412000,
+    "area_sqm": 129.6,
+    "rooms": 3,
+    "year_built": 1971,
+    "neighborhood": "Eastgate",
+    "condition": "excellent",
+    "listing_date": "2024-09-24"
+  },
+  {
+    "price": 252000,
+    "area_sqm": 140.0,
+    "rooms": 5,
+    "year_built": 1960,
+    "neighborhood": "Downtown",
+    "condition": "good",
+    "listing_date": "2023-11-14"
+  },
+  {
+    "price": 421000,
+    "area_sqm": 123.5,
+    "rooms": 3,
+    "year_built": 1994,
+    "neighborhood": "Lakeview",
+    "condition": "good",
+    "listing_date": "2024-10-22"
+  },
+  {
+    "price": 223000,
+    "area_sqm": 141.5,
+    "rooms": 1,
+    "year_built": 1972,
+    "neighborhood": "Northend",
+    "condition": "excellent",
+    "listing_date": "2024-10-05"
+  },
+  {
+    "price": 156000,
+    "area_sqm": 31.1,
+    "rooms": 3,
+    "year_built": 1990,
+    "neighborhood": "Northend",
+    "condition": "fair",
+    "listing_date": "2023-03-11"
+  },
+  {
+    "price": null,
+    "area_sqm": 98.8,
+    "rooms": 4,
+    "year_built": 1954,
+    "neighborhood": "Hillcrest",
+    "condition": "poor",
+    "listing_date": "2023-10-21"
+  },
+  {
+    "price": 176000,
+    "area_sqm": 126.2,
+    "rooms": 6,
+    "year_built": 1955,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2024-08-08"
+  },
+  {
+    "price": null,
+    "area_sqm": 116.8,
+    "rooms": 3,
+    "year_built": 1960,
+    "neighborhood": "Downtown",
+    "condition": "good",
+    "listing_date": "2023-06-26"
+  },
+  {
+    "price": 213000,
+    "area_sqm": null,
+    "rooms": 3,
+    "year_built": 1999,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2023-12-13"
+  },
+  {
+    "price": 207000,
+    "area_sqm": 125.3,
+    "rooms": 3,
+    "year_built": 1982,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2024-11-03"
+  },
+  {
+    "price": 407000,
+    "area_sqm": 121.6,
+    "rooms": 6,
+    "year_built": 2000,
+    "neighborhood": "Lakeview",
+    "condition": "fair",
+    "listing_date": "2024-12-26"
+  },
+  {
+    "price": 249000,
+    "area_sqm": 133.6,
+    "rooms": 6,
+    "year_built": 2017,
+    "neighborhood": "Southgate",
+    "condition": "poor",
+    "listing_date": "2024-11-17"
+  },
+  {
+    "price": null,
+    "area_sqm": 142.9,
+    "rooms": 2,
+    "year_built": 1978,
+    "neighborhood": "Riverside",
+    "condition": "excellent",
+    "listing_date": "2023-06-08"
+  },
+  {
+    "price": 218000,
+    "area_sqm": 63.4,
+    "rooms": 6,
+    "year_built": 1993,
+    "neighborhood": "Southgate",
+    "condition": "excellent",
+    "listing_date": "2024-09-24"
+  },
+  {
+    "price": 180000,
+    "area_sqm": 54.3,
+    "rooms": 6,
+    "year_built": 2006,
+    "neighborhood": "Southgate",
+    "condition": "poor",
+    "listing_date": "2024-01-09"
+  },
+  {
+    "price": 387000,
+    "area_sqm": 78.6,
+    "rooms": 2,
+    "year_built": 1989,
+    "neighborhood": "Lakeview",
+    "condition": "excellent",
+    "listing_date": "2024-04-25"
+  },
+  {
+    "price": 385000,
+    "area_sqm": 105.8,
+    "rooms": 4,
+    "year_built": 2014,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2023-06-15"
+  },
+  {
+    "price": 336000,
+    "area_sqm": 103.5,
+    "rooms": 1,
+    "year_built": 2016,
+    "neighborhood": "Lakeview",
+    "condition": "excellent",
+    "listing_date": "2023-10-19"
+  },
+  {
+    "price": 161000,
+    "area_sqm": 127.8,
+    "rooms": 2,
+    "year_built": 2007,
+    "neighborhood": "Southgate",
+    "condition": "excellent",
+    "listing_date": "2023-01-28"
+  },
+  {
+    "price": null,
+    "area_sqm": 105.1,
+    "rooms": 1,
+    "year_built": 1992,
+    "neighborhood": "Downtown",
+    "condition": "good",
+    "listing_date": "2023-05-21"
+  },
+  {
+    "price": 212000,
+    "area_sqm": 68.5,
+    "rooms": 1,
+    "year_built": 1960,
+    "neighborhood": "Southgate",
+    "condition": "poor",
+    "listing_date": "2023-08-09"
+  },
+  {
+    "price": 254000,
+    "area_sqm": 78.2,
+    "rooms": 1,
+    "year_built": 1956,
+    "neighborhood": "Downtown",
+    "condition": "fair",
+    "listing_date": "2024-10-16"
+  },
+  {
+    "price": 167000,
+    "area_sqm": 90.5,
+    "rooms": 5,
+    "year_built": 1980,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2023-10-26"
+  },
+  {
+    "price": 353000,
+    "area_sqm": 68.2,
+    "rooms": 3,
+    "year_built": 1958,
+    "neighborhood": "Lakeview",
+    "condition": "excellent",
+    "listing_date": "2024-07-11"
+  },
+  {
+    "price": 474000,
+    "area_sqm": 108.0,
+    "rooms": 3,
+    "year_built": 1982,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2024-01-01"
+  },
+  {
+    "price": 181000,
+    "area_sqm": 75.2,
+    "rooms": 2,
+    "year_built": 1955,
+    "neighborhood": "Southgate",
+    "condition": "good",
+    "listing_date": "2023-12-13"
+  },
+  {
+    "price": null,
+    "area_sqm": 102.6,
+    "rooms": 2,
+    "year_built": 1958,
+    "neighborhood": "Lakeview",
+    "condition": "good",
+    "listing_date": "2024-04-13"
+  },
+  {
+    "price": 204000,
+    "area_sqm": 85.3,
+    "rooms": 5,
+    "year_built": 2010,
+    "neighborhood": "Hillcrest",
+    "condition": "fair",
+    "listing_date": "2024-10-24"
+  },
+  {
+    "price": 174000,
+    "area_sqm": 153.2,
+    "rooms": 4,
+    "year_built": 2001,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2024-01-31"
+  },
+  {
+    "price": 173000,
+    "area_sqm": 93.5,
+    "rooms": 6,
+    "year_built": 2004,
+    "neighborhood": "Southgate",
+    "condition": "poor",
+    "listing_date": "2024-09-08"
+  },
+  {
+    "price": 170000,
+    "area_sqm": null,
+    "rooms": 5,
+    "year_built": 2004,
+    "neighborhood": "Hillcrest",
+    "condition": "fair",
+    "listing_date": "2024-03-30"
+  },
+  {
+    "price": 403000,
+    "area_sqm": 182.9,
+    "rooms": 1,
+    "year_built": 1959,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2024-02-20"
+  },
+  {
+    "price": 343000,
+    "area_sqm": 63.2,
+    "rooms": 4,
+    "year_built": 1954,
+    "neighborhood": "Riverside",
+    "condition": "fair",
+    "listing_date": "2023-08-30"
+  },
+  {
+    "price": 215000,
+    "area_sqm": 126.9,
+    "rooms": 3,
+    "year_built": 1997,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2023-03-20"
+  },
+  {
+    "price": 318000,
+    "area_sqm": 98.3,
+    "rooms": 2,
+    "year_built": 2013,
+    "neighborhood": "Riverside",
+    "condition": "good",
+    "listing_date": "2024-07-29"
+  },
+  {
+    "price": 188000,
+    "area_sqm": 165.2,
+    "rooms": 4,
+    "year_built": 1975,
+    "neighborhood": "Northend",
+    "condition": "fair",
+    "listing_date": "2023-03-17"
+  },
+  {
+    "price": 511000,
+    "area_sqm": 82.2,
+    "rooms": 6,
+    "year_built": 1994,
+    "neighborhood": "Lakeview",
+    "condition": "good",
+    "listing_date": "2024-07-17"
+  },
+  {
+    "price": 327000,
+    "area_sqm": 59.4,
+    "rooms": 5,
+    "year_built": 1978,
+    "neighborhood": "Lakeview",
+    "condition": "fair",
+    "listing_date": "2023-07-25"
+  },
+  {
+    "price": null,
+    "area_sqm": 139.7,
+    "rooms": 5,
+    "year_built": 1966,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2023-03-30"
+  },
+  {
+    "price": null,
+    "area_sqm": 44.5,
+    "rooms": 1,
+    "year_built": 1966,
+    "neighborhood": "Eastgate",
+    "condition": "excellent",
+    "listing_date": "2024-10-19"
+  },
+  {
+    "price": 227000,
+    "area_sqm": 57.9,
+    "rooms": 2,
+    "year_built": 1966,
+    "neighborhood": "Southgate",
+    "condition": "good",
+    "listing_date": "2023-02-26"
+  },
+  {
+    "price": 397000,
+    "area_sqm": 172.0,
+    "rooms": 5,
+    "year_built": 1986,
+    "neighborhood": "Lakeview",
+    "condition": "excellent",
+    "listing_date": "2023-09-14"
+  },
+  {
+    "price": 172000,
+    "area_sqm": 92.6,
+    "rooms": 2,
+    "year_built": 1969,
+    "neighborhood": "Northend",
+    "condition": "fair",
+    "listing_date": "2024-10-01"
+  },
+  {
+    "price": 227000,
+    "area_sqm": 90.7,
+    "rooms": 6,
+    "year_built": 2023,
+    "neighborhood": "Southgate",
+    "condition": "fair",
+    "listing_date": "2023-08-04"
+  },
+  {
+    "price": 317000,
+    "area_sqm": 87.9,
+    "rooms": 3,
+    "year_built": 2011,
+    "neighborhood": "Lakeview",
+    "condition": "fair",
+    "listing_date": "2024-12-02"
+  },
+  {
+    "price": 391000,
+    "area_sqm": 102.0,
+    "rooms": 5,
+    "year_built": 1968,
+    "neighborhood": "Eastgate",
+    "condition": "fair",
+    "listing_date": "2023-11-23"
+  },
+  {
+    "price": 170000,
+    "area_sqm": 98.7,
+    "rooms": 2,
+    "year_built": 2009,
+    "neighborhood": "Hillcrest",
+    "condition": "fair",
+    "listing_date": "2024-04-05"
+  },
+  {
+    "price": 146000,
+    "area_sqm": 137.9,
+    "rooms": 2,
+    "year_built": 1991,
+    "neighborhood": "Northend",
+    "condition": "excellent",
+    "listing_date": "2023-11-17"
+  },
+  {
+    "price": 171000,
+    "area_sqm": 100.2,
+    "rooms": 4,
+    "year_built": 2014,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2023-09-04"
+  },
+  {
+    "price": 203000,
+    "area_sqm": 72.1,
+    "rooms": 5,
+    "year_built": 1951,
+    "neighborhood": "Southgate",
+    "condition": "excellent",
+    "listing_date": "2024-03-17"
+  },
+  {
+    "price": 218000,
+    "area_sqm": 122.8,
+    "rooms": 2,
+    "year_built": 1996,
+    "neighborhood": "Downtown",
+    "condition": "good",
+    "listing_date": "2023-03-17"
+  },
+  {
+    "price": 195000,
+    "area_sqm": 86.3,
+    "rooms": 1,
+    "year_built": 2000,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2023-12-14"
+  },
+  {
+    "price": 409000,
+    "area_sqm": 100.0,
+    "rooms": 2,
+    "year_built": 1992,
+    "neighborhood": "Eastgate",
+    "condition": "excellent",
+    "listing_date": "2024-06-15"
+  },
+  {
+    "price": 190000,
+    "area_sqm": 127.2,
+    "rooms": 5,
+    "year_built": 1988,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2024-06-03"
+  },
+  {
+    "price": 244000,
+    "area_sqm": 102.8,
+    "rooms": 1,
+    "year_built": 2003,
+    "neighborhood": "Southgate",
+    "condition": "good",
+    "listing_date": "2024-12-05"
+  },
+  {
+    "price": 203000,
+    "area_sqm": 89.8,
+    "rooms": 1,
+    "year_built": 2011,
+    "neighborhood": "Southgate",
+    "condition": "fair",
+    "listing_date": "2024-10-06"
+  },
+  {
+    "price": 399000,
+    "area_sqm": 114.4,
+    "rooms": 1,
+    "year_built": 1974,
+    "neighborhood": "Riverside",
+    "condition": "poor",
+    "listing_date": "2023-11-18"
+  },
+  {
+    "price": 243000,
+    "area_sqm": 70.8,
+    "rooms": 6,
+    "year_built": 1957,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2024-06-15"
+  },
+  {
+    "price": 203000,
+    "area_sqm": 91.1,
+    "rooms": 5,
+    "year_built": 1993,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2024-11-23"
+  },
+  {
+    "price": 140000,
+    "area_sqm": 107.5,
+    "rooms": 3,
+    "year_built": 2021,
+    "neighborhood": "Northend",
+    "condition": "fair",
+    "listing_date": "2023-11-01"
+  },
+  {
+    "price": 356000,
+    "area_sqm": 156.8,
+    "rooms": 6,
+    "year_built": 1985,
+    "neighborhood": "Eastgate",
+    "condition": "fair",
+    "listing_date": "2024-08-10"
+  },
+  {
+    "price": 227000,
+    "area_sqm": 76.6,
+    "rooms": 3,
+    "year_built": 1960,
+    "neighborhood": "Southgate",
+    "condition": "fair",
+    "listing_date": "2024-03-28"
+  },
+  {
+    "price": 210000,
+    "area_sqm": null,
+    "rooms": 2,
+    "year_built": 1963,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2024-08-23"
+  },
+  {
+    "price": null,
+    "area_sqm": 110.0,
+    "rooms": 6,
+    "year_built": 2010,
+    "neighborhood": "Riverside",
+    "condition": "fair",
+    "listing_date": "2023-05-21"
+  },
+  {
+    "price": 391000,
+    "area_sqm": 102.8,
+    "rooms": 3,
+    "year_built": 1991,
+    "neighborhood": "Eastgate",
+    "condition": "fair",
+    "listing_date": "2023-03-02"
+  },
+  {
+    "price": 387000,
+    "area_sqm": null,
+    "rooms": 2,
+    "year_built": 2003,
+    "neighborhood": "Lakeview",
+    "condition": "excellent",
+    "listing_date": "2023-06-30"
+  },
+  {
+    "price": 398000,
+    "area_sqm": 70.2,
+    "rooms": 3,
+    "year_built": 1954,
+    "neighborhood": "Riverside",
+    "condition": "poor",
+    "listing_date": "2024-08-04"
+  },
+  {
+    "price": 329000,
+    "area_sqm": 90.6,
+    "rooms": 2,
+    "year_built": 2014,
+    "neighborhood": "Lakeview",
+    "condition": "good",
+    "listing_date": "2023-07-17"
+  },
+  {
+    "price": 409000,
+    "area_sqm": 145.1,
+    "rooms": 3,
+    "year_built": 2022,
+    "neighborhood": "Lakeview",
+    "condition": "good",
+    "listing_date": "2023-07-17"
+  },
+  {
+    "price": 189000,
+    "area_sqm": 126.8,
+    "rooms": 1,
+    "year_built": 1973,
+    "neighborhood": "Northend",
+    "condition": "excellent",
+    "listing_date": "2024-05-03"
+  },
+  {
+    "price": 217000,
+    "area_sqm": 126.7,
+    "rooms": 5,
+    "year_built": 2023,
+    "neighborhood": "Southgate",
+    "condition": "poor",
+    "listing_date": "2024-10-31"
+  },
+  {
+    "price": 274000,
+    "area_sqm": 119.8,
+    "rooms": 6,
+    "year_built": 1989,
+    "neighborhood": "Riverside",
+    "condition": "good",
+    "listing_date": "2024-10-16"
+  },
+  {
+    "price": 269000,
+    "area_sqm": 104.5,
+    "rooms": 5,
+    "year_built": 1997,
+    "neighborhood": "Riverside",
+    "condition": "good",
+    "listing_date": "2024-07-16"
+  },
+  {
+    "price": 221000,
+    "area_sqm": 150.3,
+    "rooms": 1,
+    "year_built": 2017,
+    "neighborhood": "Southgate",
+    "condition": "good",
+    "listing_date": "2024-12-21"
+  },
+  {
+    "price": 209000,
+    "area_sqm": 135.5,
+    "rooms": 2,
+    "year_built": 1991,
+    "neighborhood": "Northend",
+    "condition": "excellent",
+    "listing_date": "2024-03-28"
+  },
+  {
+    "price": null,
+    "area_sqm": 103.4,
+    "rooms": 2,
+    "year_built": 2015,
+    "neighborhood": "Northend",
+    "condition": "good",
+    "listing_date": "2024-07-31"
+  },
+  {
+    "price": 425000,
+    "area_sqm": 102.3,
+    "rooms": 2,
+    "year_built": 1959,
+    "neighborhood": "Eastgate",
+    "condition": "poor",
+    "listing_date": "2023-12-19"
+  },
+  {
+    "price": 476000,
+    "area_sqm": 106.1,
+    "rooms": 2,
+    "year_built": 2003,
+    "neighborhood": "Eastgate",
+    "condition": "good",
+    "listing_date": "2024-01-27"
+  },
+  {
+    "price": 5200000,
+    "area_sqm": 95.0,
+    "rooms": 3,
+    "year_built": 2019,
+    "neighborhood": "Downtown",
+    "condition": "good",
+    "listing_date": "2023-06-15"
+  },
+  {
+    "price": 310000,
+    "area_sqm": 1850.0,
+    "rooms": 4,
+    "year_built": 2005,
+    "neighborhood": "Riverside",
+    "condition": "fair",
+    "listing_date": "2023-09-01"
+  },
+  {
+    "price": 180000,
+    "area_sqm": 88.0,
+    "rooms": 99,
+    "year_built": 1998,
+    "neighborhood": "Hillcrest",
+    "condition": "poor",
+    "listing_date": "2024-02-20"
+  },
+  {
+    "price": 9900000,
+    "area_sqm": 2400.0,
+    "rooms": 12,
+    "year_built": 1911,
+    "neighborhood": "Eastgate",
+    "condition": "excellent",
+    "listing_date": "2024-11-30"
+  },
+  {
+    "price": 437000,
+    "area_sqm": 131.8,
+    "rooms": 2,
+    "year_built": 1978,
+    "neighborhood": "Lakeview",
+    "condition": "fair",
+    "listing_date": "2023-04-15"
+  },
+  {
+    "price": 268000,
+    "area_sqm": 112.1,
+    "rooms": 5,
+    "year_built": 1953,
+    "neighborhood": "Downtown",
+    "condition": "good",
+    "listing_date": "2024-10-27"
+  },
+  {
+    "price": 268000,
+    "area_sqm": 102.2,
+    "rooms": 6,
+    "year_built": 2004,
+    "neighborhood": "Southgate",
+    "condition": "fair",
+    "listing_date": "2023-06-09"
+  },
+  {
+    "price": null,
+    "area_sqm": 66.6,
+    "rooms": 1,
+    "year_built": 2008,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2024-01-23"
+  },
+  {
+    "price": 150000,
+    "area_sqm": 78.1,
+    "rooms": 1,
+    "year_built": 1979,
+    "neighborhood": "Hillcrest",
+    "condition": "good",
+    "listing_date": "2023-03-23"
+  }
+]
