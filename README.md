@@ -460,3 +460,41 @@ The code is yours under MIT No Attribution, `LICENSE`: copy it into anything, wi
 **Lesson 5.2.1, [Pretrained Models and the Weights API](https://themadsaiyantist.com/curriculum/m5/s2/l1)**
 
 - [Lab 1: Where the Parameters Sit, and a Third Shortcut](m5/s2/l1/lab1/)
+- [Lab 2: Three Sizes and One Lake](m5/s2/l1/lab2/)
+
+**Lesson 5.2.2, [Freeze and Fine-Tune on EuroSAT](https://themadsaiyantist.com/curriculum/m5/s2/l2)**
+
+- [Lab 1: Unfreezing One Stage](m5/s2/l2/lab1/)
+- [Lab 2: Three Image Sizes, Frozen](m5/s2/l2/lab2/)
+
+**Lesson 5.2.3, [Unfreezing, Careful Learning Rates and Error Analysis](https://themadsaiyantist.com/curriculum/m5/s2/l3)**
+
+- [Lab 1: Four Groups, the Stem Frozen](m5/s2/l3/lab1/)
+
+**Lesson 5.3.1, [Text as Tensors - Tokens and Embeddings](https://themadsaiyantist.com/curriculum/m5/s3/l1)**
+
+- [Lab 1: Splitting on Spaces](m5/s3/l1/lab1/)
+- [Lab 2: A Pad That Learns](m5/s3/l1/lab2/)
+
+**Lesson 5.3.2, [Self-Attention - Built From Matmuls](https://themadsaiyantist.com/curriculum/m5/s3/l2)**
+
+- [Lab 1: Attention by Loops](m5/s3/l2/lab1/)
+- [Lab 2: Proving the Masks on a Batch](m5/s3/l2/lab2/)
+
+**Lesson 5.3.3, [The Transformer Block](https://themadsaiyantist.com/curriculum/m5/s3/l3)**
+
+- [Lab 1: A Head Split Without the Transpose](m5/s3/l3/lab1/)
+- [Lab 2: Six Blocks Without the Shortcut](m5/s3/l3/lab2/)
+
+**Lesson 5.4.1, [Hugging Face - Loading a Pretrained Encoder](https://themadsaiyantist.com/curriculum/m5/s4/l1)**
+
+- [Lab 1: Pieces for Every Word](m5/s4/l1/lab1/)
+
+**Lesson 5.4.2, [Fine-Tuning the Encoder With Your Own Loop](https://themadsaiyantist.com/curriculum/m5/s4/l2)**
+
+- [Lab 1: A Schedule Stepped per Epoch](m5/s4/l2/lab1/)
+
+**Lesson 5.4.3, [The Architecture Map and the Boundary](https://themadsaiyantist.com/curriculum/m5/s4/l3)**
+
+- [Lab 1: A Fault Anywhere in the Window](m5/s4/l3/lab1/)
+- [Lab 2: Booster or Network on the Listings](m5/s4/l3/lab2/)
